@@ -1,0 +1,21 @@
+{
+    "challenge_module": "Challenge.Basic",
+    "solution_module": "Solution.Basic",
+    "theorem_names": [
+        "FlagsFaces.Challenge.flagBound",
+        "FlagsFaces.Challenge.symmetricFaceBound",
+        "FlagsFaces.Challenge.cuttingBound",
+        "FlagsFaces.Challenge.branchingBound",
+        "FlagsFaces.Challenge.weightedStepBound",
+        "FlagsFaces.Challenge.quarticBound",
+        "FlagsFaces.Challenge.volumeProductLowerBound",
+        "FlagsFaces.Challenge.volumeProductUpperBound",
+        "FlagsFaces.Challenge.flagsAndFaces"
+    ],
+    "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+    ],
+    "enable_nanoda": true
+}
